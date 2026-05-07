@@ -188,5 +188,3 @@ Example output:
 ```
 
 The `*` symbol shows the current branch where `HEAD` is pointing.
-
----

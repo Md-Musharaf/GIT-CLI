@@ -590,5 +590,3 @@ Arrow keys can be used to navigate previously executed commands.
 ```bash
 history
 ```
-
----
